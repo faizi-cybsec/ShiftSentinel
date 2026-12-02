@@ -91,7 +91,9 @@ python -m shiftsentinel.cli report --input samples/logsentinel_report.json --for
 
 ## Report Screenshots
 
-Place rendered HTML report screenshots in the [`docs/`](docs/) directory (for example, `docs/handover_report.png`) and link them here once captured from your browser.
+![Handover Report](docs/handover-report.png)
+
+*Night-shift handover report generated from the sample data with `--auto-watch`: 52 alerts grouped into 11 incidents (Critical 1 · High 23 · Medium 20 · Low 8), severity breakdown, alerts-by-hour chart, prioritized incident table, carry-over watchlist — INC-001's brute-force source 185.92.72.110 auto-added — and the analyst sign-off block.*
 
 ## Project Structure
 
